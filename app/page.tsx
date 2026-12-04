@@ -234,7 +234,7 @@ export default function Home() {
                 <dl>
                   <dt>Endereço</dt>
                   <dd>
-                    R. Ramiro Barcelos, 910, Centro
+                    R. Carlos Bulamarque, 342, Centro
                     <br />
                     São José do Norte / RS, 96225-000
                   </dd>
@@ -254,7 +254,7 @@ export default function Home() {
               <div className="map-placeholder reveal">
                 <iframe
                   className="map-frame"
-                  src="https://www.google.com/maps?q=R.+Ramiro+Barcelos,+910,+Centro,+S%C3%A3o+Jos%C3%A9+do+Norte,+RS,+96225-000&output=embed"
+                  src="https://www.google.com/maps?q=R.+Carlos+Bulamarque,+342,+Centro,+S%C3%A3o+Jos%C3%A9+do+Norte,+RS,+96225-000&output=embed"
                   title="Localização da Comar Móveis Planejados no Google Maps"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

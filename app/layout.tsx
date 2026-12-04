@@ -57,7 +57,7 @@ const jsonLd = {
   telephone: "+5553999044420",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "R. Ramiro Barcelos, 910, Centro",
+    streetAddress: "R. Carlos Bulamarque, 342, Centro",
     addressLocality: "São José do Norte",
     addressRegion: "RS",
     postalCode: "96225-000",

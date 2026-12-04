@@ -432,7 +432,7 @@ export default function V2Landing() {
         </div>
         <div className={styles.footerAddress}>
           <b>Visite nosso showroom</b>
-          <span>R. Ramiro Barcelos, 910 · Centro</span>
+          <span>R. Carlos Bulamarque, 342 · Centro</span>
           <span>São José do Norte / RS</span>
         </div>
         <div className={styles.footerContact}>

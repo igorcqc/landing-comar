@@ -177,7 +177,7 @@ export default function V3Landing() {
           <div className={s.finalCopy}><span className={s.eyebrow}>Seu próximo passo</span><h2>A casa é sua.<br /><em>O projeto também<br />precisa ser.</em></h2><p>Conte o que você quer transformar. Vamos encontrar, juntos, o melhor jeito de aproveitar seu espaço.</p><button className={s.primary} onClick={() => open("final")}>Quero fazer meu projeto <Arrow /></button><small>Perguntas rápidas. Atendimento pelo WhatsApp.</small></div>
         </section>
       </main>
-      <footer className={s.footer}><a className={s.brand} href="#inicio">COMAR<small>MÓVEIS PLANEJADOS</small></a><p>R. Ramiro Barcelos, 910 · Centro<br />São José do Norte / RS</p><div><a href="tel:+5553999044420">(53) 99904-4420</a><small>© 2026 Comar Móveis Planejados</small></div></footer>
+      <footer className={s.footer}><a className={s.brand} href="#inicio">COMAR<small>MÓVEIS PLANEJADOS</small></a><p>R. Carlos Bulamarque, 342 · Centro<br />São José do Norte / RS</p><div><a href="tel:+5553999044420">(53) 99904-4420</a><small>© 2026 Comar Móveis Planejados</small></div></footer>
       {!quizOpen && <div className={s.mobileBar}><button className={s.primary} onClick={() => open("mobile_fixo")}>Quero fazer meu projeto <Arrow /></button></div>}
       {quizOpen && <V3Quiz onClose={close} />}
     </div>
